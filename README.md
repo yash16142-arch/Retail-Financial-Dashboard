@@ -33,16 +33,6 @@ The dashboard provides interactive visualizations to help businesses understand 
 - Analyze customer payment preferences.
 - Monitor revenue and profitability.
 - Support business decision-making.
-## Project Structure
-```text
-Retail-Financial-Dashboard/
-│
-├── README.md
-├── Dashboard/
-├── Images/
-├── Dataset/
-└── Documentation/
-```
 ## How to Use
 1. Download or clone this repository.
 2. Open the Power BI `.pbix` file using Power BI Desktop.
