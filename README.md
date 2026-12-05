@@ -21,7 +21,7 @@ The dashboard provides interactive visualizations to help businesses understand 
 5. City-wise geographical sales distribution.
 6. Interactive filters for region, payment method, and gender.
 ## Tools and Technologies
--SQL
+- SQL
 - Microsoft Power BI
 - Power Query
 - DAX
